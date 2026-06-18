@@ -1,0 +1,14 @@
+{
+  "name": "ultra-second-brain",
+  "owner": { "name": "Paul Zabalegui", "url": "https://github.com/poruzetto" },
+  "description": "Ultra Second Brain — agent-readable development memory for Claude Code.",
+  "version": "0.1.0",
+  "plugins": [
+    {
+      "name": "ultra-second-brain",
+      "source": "./",
+      "description": "Per-repo dev wikis + a sparse diary of breakthroughs, read by agents via the `memory` MCP.",
+      "license": "MIT"
+    }
+  ]
+}

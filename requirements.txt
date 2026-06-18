@@ -1,0 +1,5 @@
+# Installed on first run into $CLAUDE_PLUGIN_DATA/site by scripts/bootstrap.sh.
+# The capture/hook path needs none of these (standard library only); these are
+# for the MCP server (mcp) and optional LLM distillation (anthropic).
+mcp>=1.2
+anthropic>=0.40

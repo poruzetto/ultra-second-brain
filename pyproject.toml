@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ultra-second-brain"
+version = "0.1.0"
+description = "Per-repo development wikis + a sparse diary of breakthroughs — agent-readable memory for Claude Code."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Paul Zabalegui" }]
+keywords = ["claude-code", "mcp", "memory", "obsidian", "second-brain", "agents"]
+dependencies = ["mcp>=1.2"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/poruzetto/ultra-second-brain"
+Repository = "https://github.com/poruzetto/ultra-second-brain"
+
+[project.scripts]
+usb = "usb.cli:main"
+memory-hook = "usb.hook:main"
+usb-mcp = "usb.mcp_server:run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/usb"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

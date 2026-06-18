@@ -1,0 +1,13 @@
+{
+  "name": "ultra-second-brain",
+  "displayName": "Ultra Second Brain",
+  "version": "0.1.0",
+  "description": "Per-repo dev wikis + a sparse diary of breakthroughs. Captures every edit, command, test and mistake; promotes only groundbreaking findings; agents read it via the `memory` MCP.",
+  "author": { "name": "Paul Zabalegui", "url": "https://github.com/poruzetto" },
+  "homepage": "https://github.com/poruzetto/ultra-second-brain",
+  "repository": "https://github.com/poruzetto/ultra-second-brain",
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "obsidian", "second-brain", "agents", "diary"],
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./.mcp.json"
+}
